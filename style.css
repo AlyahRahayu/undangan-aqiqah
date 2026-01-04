@@ -1,0 +1,152 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to bottom, #fdfcfb, #e2f0e8);
+}
+
+/* OPENING */
+.opening {
+    height: 100vh;
+    background:
+        radial-gradient(circle at top, rgba(255,255,255,0.08), transparent),
+        linear-gradient(to bottom, #002f2b, #2c786c);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    position: relative;
+}
+
+.opening-bismillah {
+    font-size: 18px;
+    margin-bottom: 20px;
+    opacity: 0.9;
+}
+
+.opening-text {
+    font-size: 15px;
+    line-height: 1.6;
+    max-width: 400px;
+    opacity: 0.9;
+}
+
+.opening-title {
+    margin: 30px 0;
+    font-size: 42px;
+    letter-spacing: 3px;
+}
+
+.opening button {
+    padding: 12px 32px;
+    border: none;
+    border-radius: 30px;
+    background: white;
+    color: #004445;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* ORNAMEN */
+.ornament-top,
+.ornament-bottom {
+    width: 120px;
+    height: 2px;
+    background: rgba(255,255,255,0.5);
+    margin: 20px 0;
+}
+
+
+.ornament {
+    font-size: 48px;
+    margin-bottom: 10px;
+    opacity: 0.9;
+}
+
+.opening-sub {
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+.opening-title {
+    font-size: 36px;
+    margin: 10px 0;
+}
+
+.opening-ayat {
+    font-style: italic;
+    opacity: 0.9;
+    margin-bottom: 25px;
+}
+
+.opening button {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 30px;
+    background: white;
+    color: #004445;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* CONTENT */
+.container {
+    max-width: 600px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.hidden {
+    display: none;
+}
+
+.basmalah {
+    font-size: 18px;
+}
+
+.nama-anak {
+    color: #004445;
+}
+
+.card {
+    background: #f1fdfb;
+    padding: 15px;
+    border-radius: 15px;
+    margin: 20px 0;
+}
+
+.countdown {
+    margin: 20px 0;
+    font-weight: bold;
+}
+
+.btn {
+    display: block;
+    margin: 10px auto;
+    padding: 12px 20px;
+    width: 80%;
+    border-radius: 30px;
+    text-decoration: none;
+    color: white;
+}
+
+.maps {
+    background: #607d8b;
+}
+
+.doa {
+    font-style: italic;
+    margin-top: 20px;
+}
+
+.penutup {
+    margin-top: 25px;
+    font-size: 14px;
+}
